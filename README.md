@@ -22,7 +22,13 @@ every artifact, hash, and record — lives at the DOI above.
 - `CLAIMS-LEDGER.md` — every claim in the packet, tied to its evidence and its
   stated strength.
 
-## Reproduce claim 2
+## Methods note
+
+- *Predicates vs Explanations* — the lab’s methods note on testing a result’s
+  story separately from its definitions, drawn from an incident in this record.
+    Adopted Dec 22, 2026; its own record: Zenodo — https://doi.org/10.5281/zenodo.25531739
+
+  ## Reproduce claim 2
 
 `2026-12-21-step122-runner-packet.zip` contains the Step 122 input bundle
 (6 input data files, 4 scripts, manifest with hashes), the regeneration record
